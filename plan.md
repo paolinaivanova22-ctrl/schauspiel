@@ -37,7 +37,8 @@ Ehrlich: **Nur Filme schauen bringt nichts.** Ein Festival lohnt sich nur geziel
   - **Kostenlos**, Wohnort egal.
   - Du schließt online einen Wahrnehmungsvertrag ab und **meldest jede Produktion**, in der du mitgespielt hast. Ohne Meldung gibt es kein Geld.
 - **SWISSPERFORM** = das Schweizer Gegenstück. Ebenfalls kostenlos. Relevant für Filme/Serien auf SRG-Sendern. Meldung über ein Filmografie-Formular (Titel, Regie, Jahr, Rolle, Drehtage).
-- **Für dich:** Jetzt noch nichts zu tun (keine gesendeten Credits). **Sobald der erste TV-/Kinojob kommt: bei beiden anmelden.** Ob Werbespots Ausschüttungen auslösen, ist unklar und im Einzelfall bei GVL/SWISSPERFORM zu erfragen.
+- **Anmelden geht jederzeit, auch ohne Credits.** Der Wahrnehmungsvertrag ist kostenlos und an keine Mitwirkung geknüpft. Geld gibt es aber erst, wenn eine Produktion mit dir medial genutzt wird (TV, Streaming, DVD) und du sie meldest. Live-Theater zählt nicht.
+- **Für dich:** Anmeldung kann man jetzt erledigen, bringt aber erst mit dem ersten gesendeten Job Geld. Beim Wohnsitz in der Schweiz steuerliche Behandlung bei der GVL erfragen. **Sobald der erste TV-/Kinojob kommt: bei beiden anmelden.** Ob Werbespots Ausschüttungen auslösen, ist unklar und im Einzelfall bei GVL/SWISSPERFORM zu erfragen.
 
 ## Budget 500 €
 | Posten | Rahmen |

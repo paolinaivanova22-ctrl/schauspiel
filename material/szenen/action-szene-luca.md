@@ -67,4 +67,4 @@ Sie sieht auf den Mann am Boden. Schnitt.
 - Kamera 1: Totale (Choreo lesbar). Kamera 2: nah auf Mira (Reaktionen)
 - Gesicht bei jedem Treffer klar sichtbar, Schläge am Objektiv vorbei
 - Mutterstimme vorher separat aufnehmen (jemand Serbischsprachiges oder du selbst verfremdet)
-- Mit dem US-Coach den Text vorher durchgehen. Ob Mira mit Akzent spricht oder ohne, ist eine Entscheidung: mit leichtem Balkan-Akzent für diese Rolle, die US-Version zeigt ihr dann in Szene B.
+- Mit dem US-Coach den Text vorher durchgehen. Akzent-Entscheidung: Mira spricht Englisch mit leichtem Balkan-Akzent (passt zur Figur). Den amerikanischen Akzent zeigt dann die zweite Szene.

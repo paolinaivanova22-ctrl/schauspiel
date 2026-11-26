@@ -15,3 +15,4 @@ Ziel: zeitnah ein starkes Engagement (Film, Serie, Theater, Werbung) bekommen.
 - `bewerbungen/tracker.md` – alle Castings/Bewerbungen mit Status
 - `material/` – Vita, Anschreiben-Vorlagen, Szenen/Monologe, Showreel-Plan
 - `plan.md` – Wochenplan und Ziele
+- `protokoll.md` – Merksätze, Grundsätze, Entscheidungen (bei „fürs Protokoll“ hier eintragen)

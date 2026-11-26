@@ -50,9 +50,18 @@ Ehrlich: **Nur Filme schauen bringt nichts.** Ein Festival lohnt sich nur geziel
 | Festivals, GVL, e-TALENTA | 0 € |
 _(LA-Reise läuft als Urlaub separat)_
 
+## Priorität jetzt (Stand 26.11.2026)
+1. **Action-Szene mit Luca** (Choreo + Gegner zugesagt). Text: `material/szenen/action-szene-luca.md`
+2. **Tanz-Skillvideo** im Pole-Studio. HMS-Studentin anfragen: `material/nachricht-hms-studentin.md`
+3. **Zweite Reel-Szene** auswählen (Englisch oder Schweizerdeutsch, Typ Outer Banks)
+
 ## Diese Woche
 - [ ] Datenblatt-Fehler korrigieren lassen (siehe `profil/profil.md`)
 - [ ] Spielalter auf Filmmakers anpassen (Vorschlag 20–29)
 - [ ] E-Mail an 1111: Zählen Schul-Theaterproduktionen?
 - [ ] LA-Termine der Märzferien mit Freunden abstimmen
 - [ ] Auswahl der LA-Szenen bestätigen → Claude schreibt die Texte
+- [ ] Action-Szene an Luca schicken, Probentermine ausmachen
+- [ ] HMS-Studentin wegen Tanz-Video anschreiben (Preis erfragen)
+- [ ] Gmail-Signatur einrichten (`material/email-signatur.md`)
+- [ ] GVL-Wahrnehmungsvertrag online abschließen (kostenlos)

@@ -1,0 +1,24 @@
+# Protokoll – Grundsätze, Entscheidungen, Merksätze
+
+## Merksätze (von Dozenten und aus Gesprächen)
+- **Penetrant sein ist Teil des Jobs.** Niemand wartet in dieser Branche auf dich. Sich sichtbar machen ist Arbeit, nicht Aufdringlichkeit.
+  - Bei **jedem** neuen Material (Schulprojekt, Szene, Reel, Foto, Dreh) → an Caster, Agenturen, Regie-Kontakte schicken.
+  - Bei Agenturen **dranbleiben**: nach einer Bewerbung nachfassen („Braucht ihr gerade jemanden in meinem Typ?“, „Ich habe neues Material“).
+  - **Menge zählt:** so viele Bewerbungen wie möglich, nicht auf die eine Antwort warten.
+  - Professionell bleiben: kurz, freundlich, immer mit einem Anlass (News, neues Material, passende Rolle). Pro Kontakt etwa alle 6–8 Wochen, nicht täglich.
+- **Immer mit Schauspiel-E-Mail-Signatur** schreiben (siehe `material/email-signatur.md`), mit Links zu Filmmakers usw.
+- **Werte:** Keine Projekte, die gegen die eigene Moral gehen. Lieber Geschichten, die etwas bewegen.
+
+## Wichtige Institutionen
+- **GVL** (Deutschland): kostenloser Wahrnehmungsvertrag, jederzeit möglich. Geld nur für gemeldete Produktionen mit medialer Nutzung (TV, Streaming).
+- **SWISSPERFORM** (Schweiz): Gegenstück zur GVL, kostenlos, für Filme/Serien auf SRG-Sendern. Meldung über Filmografie-Formular. **Beim ersten Schweizer TV-/Kinojob anmelden.**
+- **BFFS** (Bundesverband Schauspiel): Rechtsberatung, u. a. für den Agenturwechsel.
+
+## Entscheidungen
+| Datum | Entscheidung |
+|---|---|
+| 18.11.2026 | Kein 3. Jahr (Masterclass) an der Zerboni; Psychologiestudium in der Schweiz ab Sommer 2027 parallel |
+| 18.11.2026 | Kein Theater; nur Film, Serie, Werbung |
+| 20.11.2026 | Keine teure Demobandfirma; eigenes Material mit Filmstudierenden und Freunden |
+| 20.11.2026 | Agenturbewerbungen erst mit neuem Reel (Frühjahr 2027); Schweizer Werbe-Karteien schon jetzt möglich |
+| 26.11.2026 | **Priorität 1:** Action-/Kampfszene mit Luca (Choreo + Gegner). **Priorität 2:** Tanz-Skillvideo im Pole-Studio. Danach zweite Reel-Szene (Englisch oder Schweizerdeutsch, Typ Outer Banks) |

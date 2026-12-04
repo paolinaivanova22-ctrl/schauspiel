@@ -1,9 +1,10 @@
 # Action-Szene Tiefgarage (mit Luca)
 _Version 2 nach Paolinas Idee, 04.12.2026. Dauer gesamt ca. 60–80 s._
 
+_Fertiges Drehbuch zum Verschicken: `Tiefgarage_Script.pdf`_
 **Figuren:**
 - MIRA (Paolina): Stefans Schwester, telefoniert mit ihrer Mama
-- DER TYP (Luca): Kleingangster, dem Stefan Geld schuldet
+- NIKO (gespielt von Luca): Kleingangster, dem Stefan Geld schuldet
 
 **Ort:** Tiefgarage, Nacht. Mira läuft Richtung Auto, Handy am Ohr.
 
@@ -22,7 +23,7 @@ _Version 2 nach Paolinas Idee, 04.12.2026. Dauer gesamt ca. 60–80 s._
 
 Von weitem, frech:
 
-> **LUCA:** Ey! Du bist doch Stefans Schwester.
+> **NIKO:** Ey! Du bist doch Stefans Schwester.
 
 Mira bleibt stehen. Ins Handy:
 
@@ -31,11 +32,11 @@ Mira bleibt stehen. Ins Handy:
 
 Sie steckt das Handy in die Jackentasche, **ohne aufzulegen**.
 
-> **LUCA:** Wo ist dein Bruder, hm? Weißt du, dass er mir noch Geld schuldet?
+> **NIKO:** Wo ist dein Bruder, hm? Weißt du, dass er mir noch Geld schuldet?
 >
 > **MIRA:** Dann klär das mit ihm. Wenn du dich traust. Und lass mich da raus.
 >
-> **LUCA:** Du richtest deinem Bruder was aus: Freitag. Fünftausend. Sonst komm ich nicht mehr zu ihm, sondern zu euch nach Hause.
+> **NIKO:** Du richtest deinem Bruder was aus: Freitag. Fünftausend. Sonst komm ich nicht mehr zu ihm, sondern zu euch nach Hause.
 >
 > **MIRA:** Verpiss dich. Ich richte gar nichts aus.
 
@@ -62,14 +63,14 @@ Schweres Atmen. Mira holt das Handy aus der Jackentasche. Zwingt sich zu einer n
 - **„Ajoj, bože moj“** und **„Bože moj“** am Ende: typisch genervte Tochter. Darf gedehnt, fast komisch klingen. Der Kontrast zum Kampf davor ist der Moment, den man sich merkt.
 - **„samo što nisam stigla“**: weibliche Form (*stigla*), heißt wörtlich „gleich bin ich angekommen“.
 - **„Zašto?“**: Hier spricht die Mama, Mira reagiert nur. Eine kleine Pause davor lassen.
-- Luca auf Deutsch, Mira wechselt zwischen Serbisch (Familie) und Deutsch (Welt draußen). Das zeigt sofort, wer sie ist.
+- Niko spricht Deutsch, Mira wechselt zwischen Serbisch (Familie) und Deutsch (Welt draußen). Das zeigt sofort, wer sie ist.
 
 ## Englische Variante (fürs internationale Reel)
 Wenn die Szene auch auf Englisch gedreht wird, bleiben die serbischen Telefonate gleich:
-- **LUCA:** Hey! You're Stefan's sister.
-- **LUCA:** Where's your brother, huh? You know he owes me money?
+- **NIKO:** Hey! You're Stefan's sister.
+- **NIKO:** Where's your brother, huh? You know he owes me money?
 - **MIRA:** Then take it up with him. If you've got the guts. And leave me out of it.
-- **LUCA:** You tell your brother this: Friday. Five grand. Or I'm not coming to him, I'm coming to your house.
+- **NIKO:** You tell your brother this: Friday. Five grand. Or I'm not coming to him, I'm coming to your house.
 - **MIRA:** Piss off. I'm not telling him anything.
 
 Tipp: beide Versionen am selben Drehtag drehen, der Kampf ist dann nur einmal nötig.
@@ -77,5 +78,5 @@ Tipp: beide Versionen am selben Drehtag drehen, der Kampf ist dann nur einmal n�
 ## Drehhinweise
 - Kamera 1: Totale (Choreo lesbar). Kamera 2: nah auf Mira (Reaktionen)
 - Gesicht bei jedem Treffer sichtbar, Schläge am Objektiv vorbei
-- Telefon-Anfang: Mira kommt auf die Kamera zu, Luca zuerst nur als Stimme aus dem Off, dann im Bild
+- Telefon-Anfang: Mira kommt auf die Kamera zu, Niko zuerst nur als Stimme aus dem Off, dann im Bild
 - Ton: Ansteckmikro bei beiden. Tiefgaragen hallen stark, deshalb Text eher leise und nah spielen

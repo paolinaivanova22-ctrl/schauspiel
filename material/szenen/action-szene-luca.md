@@ -1,70 +1,81 @@
-# Action-Szene „Pusti me“ (für Luca)
-_Originaltext von Claude, frei verwendbar. Dauer gesamt ca. 60–80 s._
+# Action-Szene Tiefgarage (mit Luca)
+_Version 2 nach Paolinas Idee, 04.12.2026. Dauer gesamt ca. 60–80 s._
 
 **Figuren:**
-- MIRA (26): kommt aus Serbien, lebt seit Jahren im Ausland. Kontrolliert, warm, wenn sie darf, gefährlich, wenn sie muss.
-- DER MANN (Luca): kennt Miras Bruder. Ruhig, höflich, bedrohlich.
+- MIRA (Paolina): Stefans Schwester, telefoniert mit ihrer Mama
+- DER TYP (Luca): Kleingangster, dem Stefan Geld schuldet
 
-**Ort:** Tiefgarage oder leeres Treppenhaus, Nacht. Leise, kaltes Licht.
+**Ort:** Tiefgarage, Nacht. Mira läuft Richtung Auto, Handy am Ohr.
+
+**Sprache:** Serbisch umgangssprachlich (Belgrad, ekavisch). So klingt es in serbischen Filmen und Serien.
 
 ---
 
-**1. Ankunft (ca. 15 s)**
+## 1. Telefonat (ca. 15 s)
 
-Mira geht zu ihrem Auto, Handy am Ohr.
-
-> **MIRA** (Serbisch, sanft): Mama, dobro sam. Sutra te zovem. Spavaj.
-> _(Mama, mir geht's gut. Ich ruf dich morgen an. Schlaf.)_
-
-Sie steckt das Handy weg, **ohne aufzulegen**. Sie sucht den Schlüssel. Bemerkt ihn. Bleibt stehen.
-
-**2. Gespräch (ca. 20 s)**
-
-> **DER MANN:** Mira. You weren't supposed to come back.
+> **MIRA** (Serbisch, genervt-liebevoll):
+> Mama, ajde smiri se, sredićemo to. Evo me, samo što nisam stigla kući. … Zašto? … Ajoj, bože moj.
 >
-> **MIRA:** I came back for what's mine.
->
-> **DER MANN:** Your brother made a deal. Deals get paid.
->
-> **MIRA:** Then he can pay. I'm done with all of you.
+> _(Mama, beruhig dich doch, das kriegen wir schon hin. Ich bin gleich zu Hause. … Wieso? … Ach, mein Gott.)_
 
-Sie will an ihm vorbei. Er packt ihr Handgelenk.
+## 2. Konfrontation (ca. 20 s)
 
-> **MIRA** (leise, Serbisch): Pusti me.
+Von weitem, frech:
+
+> **LUCA:** Ey! Du bist doch Stefans Schwester.
+
+Mira bleibt stehen. Ins Handy:
+
+> **MIRA** (Serbisch): Mama, čekaj malo.
+> _(Mama, warte kurz.)_
+
+Sie steckt das Handy in die Jackentasche, **ohne aufzulegen**.
+
+> **LUCA:** Wo ist dein Bruder, hm? Weißt du, dass er mir noch Geld schuldet?
+>
+> **MIRA:** Dann klär das mit ihm. Wenn du dich traust. Und lass mich da raus.
+>
+> **LUCA:** Du richtest deinem Bruder was aus: Freitag. Fünftausend. Sonst komm ich nicht mehr zu ihm, sondern zu euch nach Hause.
+>
+> **MIRA:** Verpiss dich. Ich richte gar nichts aus.
+
+Sie will weiter. Er packt sie fest am Handgelenk. Sie dreht sich um.
+
+_(Optional, leise, bevor es losgeht:)_
+> **MIRA** (Serbisch): Pusti me.
 > _(Lass mich los.)_
 
-Er lässt nicht los. Er lächelt.
+## 3. Kampf (ca. 25–35 s, Choreo: Luca)
 
-> **MIRA:** I said… let go.
+## 4. Ende (ca. 10 s)
 
-**3. Kampf (ca. 25–35 s, Choreo: Luca)**
+Schweres Atmen. Mira holt das Handy aus der Jackentasche. Zwingt sich zu einer normalen, leicht genervten Stimme:
 
-Vorschläge für Beats, Luca entscheidet:
-1. Handgelenk-Befreiung, Stoß, sie will zum Auto
-2. Er blockiert den Weg. Sie kassiert einen Treffer und prallt gegen Auto/Wand (**Reaktion zeigen**)
-3. Kurzer Moment am Boden. Angst, dann Entschluss
-4. Konter: Tritt (Knie/Körper), Ellbogen, Griff/Wurf
-5. Er geht zu Boden. Sie steht über ihm, bereit, zuzuschlagen. **Tut es nicht.**
-
-**4. Ende (ca. 10–15 s)**
-
-Schweres Atmen. Aus der Tasche hört man leise die Stimme der Mutter: „Mira? Mira?“
-Mira holt das Handy raus. Ihre Hand zittert. Sie zwingt sich zu einer ruhigen Stimme.
-
-> **MIRA** (Serbisch): Tu sam, mama. Sve je u redu.
-> _(Ich bin da, Mama. Alles in Ordnung.)_
-
-Sie sieht auf den Mann am Boden. Schnitt.
+> **MIRA** (Serbisch):
+> Daaa, mama, sve je okej. Morala sam nešto da završim. Evo me, stižem. Bože moj.
+>
+> _(Jaaa, Mama, alles gut. Musste noch was erledigen. Bin gleich da. Mein Gott.)_
 
 ---
 
-## Was die Szene zeigt
-- Englisch mit amerikanischem Akzent **und** Serbisch
-- Kampf mit Schauspiel: Angst, Wut, Kontrolle
-- Den Wechsel von Gewalt zu Zärtlichkeit (Mutter am Telefon). Das ist der Moment, den Caster sich merken.
+## Aussprache- und Spielhinweise
+- **„Ajoj, bože moj“** und **„Bože moj“** am Ende: typisch genervte Tochter. Darf gedehnt, fast komisch klingen. Der Kontrast zum Kampf davor ist der Moment, den man sich merkt.
+- **„samo što nisam stigla“**: weibliche Form (*stigla*), heißt wörtlich „gleich bin ich angekommen“.
+- **„Zašto?“**: Hier spricht die Mama, Mira reagiert nur. Eine kleine Pause davor lassen.
+- Luca auf Deutsch, Mira wechselt zwischen Serbisch (Familie) und Deutsch (Welt draußen). Das zeigt sofort, wer sie ist.
+
+## Englische Variante (fürs internationale Reel)
+Wenn die Szene auch auf Englisch gedreht wird, bleiben die serbischen Telefonate gleich:
+- **LUCA:** Hey! You're Stefan's sister.
+- **LUCA:** Where's your brother, huh? You know he owes me money?
+- **MIRA:** Then take it up with him. If you've got the guts. And leave me out of it.
+- **LUCA:** You tell your brother this: Friday. Five grand. Or I'm not coming to him, I'm coming to your house.
+- **MIRA:** Piss off. I'm not telling him anything.
+
+Tipp: beide Versionen am selben Drehtag drehen, der Kampf ist dann nur einmal nötig.
 
 ## Drehhinweise
 - Kamera 1: Totale (Choreo lesbar). Kamera 2: nah auf Mira (Reaktionen)
-- Gesicht bei jedem Treffer klar sichtbar, Schläge am Objektiv vorbei
-- Mutterstimme vorher separat aufnehmen (jemand Serbischsprachiges oder du selbst verfremdet)
-- Mit dem US-Coach den Text vorher durchgehen. Akzent-Entscheidung: Mira spricht Englisch mit leichtem Balkan-Akzent (passt zur Figur). Den amerikanischen Akzent zeigt dann die zweite Szene.
+- Gesicht bei jedem Treffer sichtbar, Schläge am Objektiv vorbei
+- Telefon-Anfang: Mira kommt auf die Kamera zu, Luca zuerst nur als Stimme aus dem Off, dann im Bild
+- Ton: Ansteckmikro bei beiden. Tiefgaragen hallen stark, deshalb Text eher leise und nah spielen

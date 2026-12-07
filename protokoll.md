@@ -9,6 +9,8 @@
 - **Immer mit Schauspiel-E-Mail-Signatur** schreiben (siehe `material/email-signatur.md`), mit Links zu Filmmakers usw.
 - **Werte:** Keine Projekte, die gegen die eigene Moral gehen. Lieber Geschichten, die etwas bewegen.
 
+- **Valentina Popović (Dozentin, 07.12.2026):** Wer in den englischsprachigen Raum will, soll das unbedingt angehen. Ein US-Artist-Visum sei machbar. → wird recherchiert (`material/usa-weg.md`).
+
 ## Wichtige Institutionen
 - **GVL** (Deutschland): kostenloser Wahrnehmungsvertrag, jederzeit möglich. Geld nur für gemeldete Produktionen mit medialer Nutzung (TV, Streaming).
 - **SWISSPERFORM** (Schweiz): Gegenstück zur GVL, kostenlos, für Filme/Serien auf SRG-Sendern. Meldung über Filmografie-Formular. **Beim ersten Schweizer TV-/Kinojob anmelden.**
@@ -21,4 +23,5 @@
 | 18.11.2026 | Kein Theater; nur Film, Serie, Werbung |
 | 20.11.2026 | Keine teure Demobandfirma; eigenes Material mit Filmstudierenden und Freunden |
 | 20.11.2026 | Agenturbewerbungen erst mit neuem Reel (Frühjahr 2027); Schweizer Werbe-Karteien schon jetzt möglich |
+| 07.12.2026 | Ziel bestätigt: englischsprachiger Markt (USA/international) **und** Psychologie zu Ende studieren (sicherer Hafen + Leidenschaft; Fernziel Forschung/Therapie, evtl. für Schauspieler:innen). Nach der Zerboni zuerst eine seriöse Agentur in Europa für erste Drehtage/Credits. |
 | 26.11.2026 | **Priorität 1:** Action-/Kampfszene mit Luca (Choreo + Gegner). **Priorität 2:** Tanz-Skillvideo im Pole-Studio. Danach zweite Reel-Szene (Englisch oder Schweizerdeutsch, Typ Outer Banks) |

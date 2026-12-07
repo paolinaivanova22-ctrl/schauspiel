@@ -42,9 +42,6 @@ Sie steckt das Handy in die Jackentasche, **ohne aufzulegen**.
 
 Sie will weiter. Er packt sie fest am Handgelenk. Sie dreht sich um.
 
-_(Optional, leise, bevor es losgeht:)_
-> **MIRA** (Serbisch): Pusti me.
-> _(Lass mich los.)_
 
 ## 3. Kampf (ca. 25–35 s, Choreo: Luca)
 

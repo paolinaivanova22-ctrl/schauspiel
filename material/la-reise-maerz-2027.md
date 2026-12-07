@@ -29,11 +29,12 @@ In ca. 2 Wochen mit Freunden (Filmemacher und Schauspieler) drehen:
 - **Woche 2 in LA:** Drehtage C + D + E, Puffer.
 - **Danach:** Schnitt (Freunde oder selbst), Reel bis spätestens Ende April fertig.
 
-## Wichtig: Einreise
-- Mit Schweizer Pass reist du über ESTA ein (Tourismus/Besuch). Bezahlte Arbeit ist damit **nicht** erlaubt.
-- Unbezahlte Aufnahmen mit Freunden fürs eigene Portfolio sind etwas anderes als ein Job. Trotzdem: kein Geld annehmen, keine Rolle in kommerziellen Produktionen.
-- Wenn du bei der Einreise gefragt wirst: wahrheitsgemäß antworten (Urlaub, Freunde besuchen).
-- Bei Unsicherheit vorher offizielle Infos (US-Botschaft Bern) prüfen.
+## Wichtig: Einreise (aktualisiert 07.12.2026, siehe `material/usa-weg.md`)
+- Mit Schweizer Pass reist du über ESTA ein. Bezahlte Arbeit ist damit **nicht** erlaubt.
+- Ob unbezahlte Reel- oder Kurzfilm-Drehs unter ESTA erlaubt sind, ist **rechtlich unklar**. Auch unbezahltes professionelles Drehen kann problematisch sein.
+- **Vor der Reise kurz eine US-Einwanderungsanwältin fragen** (Erstberatung). Danach entscheiden, ob und was in LA gedreht wird.
+- An der Grenze **alle Fragen vollständig und wahrheitsgemäß beantworten**. Nichts verschweigen.
+- Sichere Alternative: Szenen mit Michaela vor allem **proben und planen**, gedreht wird dort nur, was die Anwältin für unbedenklich hält. Den Rest in Europa drehen.
 
 ## Bonus vor Ort
 - Bei Michelle Danner (dort hast du 2018 trainiert) nachfragen, ob du in den Ferien einen Drop-in-Kurs machen kannst. Das hält den Kontakt warm.

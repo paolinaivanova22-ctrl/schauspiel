@@ -55,6 +55,17 @@ _(LA-Reise läuft als Urlaub separat)_
 2. **Tanz-Skillvideo** im Pole-Studio. HMS-Studentin anfragen: `material/nachricht-hms-studentin.md`
 3. **Zweite Reel-Szene** auswählen (Englisch oder Schweizerdeutsch, Typ Outer Banks)
 
+## Psychologie (siehe `material/psychologie-bachelor-remote.md`)
+- [ ] **Schlüsselfrage klären:** Assessment an der UZH **einmal** oder **zweimal** nicht bestanden? (UZH-Portal / info.bachelor@psychologie.uzh.ch). Bis 20.12.2026 schriftliche Bestätigung holen.
+- [ ] Bei nur einmal nicht bestanden: UniDistance Suisse (CHF 1'300/Semester, komplett online). Anmeldefrist Herbst 2027: **31.05.2027**. Im Januar Student Services kontaktieren (0840 840 870, studentservices@unidistance.ch), Infowebinar im März/April besuchen.
+- [ ] Bei zweimal nicht bestanden: Beratung BIZ Luzern (041 228 52 52), vor jeder Zahlung schriftlich klären, ob ein Schweizer Master später möglich ist.
+
+## LA-Reise (siehe `material/la-reise-kosten.md`)
+- [ ] Ferientermine der **Zerboni** bestätigen (Hamburger Schulferien: 01.–12.03.2027)
+- [ ] Mit Michaela abstimmen, Unterkunft klären
+- [ ] Flug bis Mitte Januar buchen, Preisalarm setzen (HAM über FRA/ZRH, ca. 550–900 €)
+- [ ] Erstberatung US-Einwanderungsanwältin vor dem Abflug
+
 ## Diese Woche
 - [ ] Datenblatt-Fehler korrigieren lassen (siehe `profil/profil.md`)
 - [ ] Spielalter auf Filmmakers anpassen (Vorschlag 20–29)

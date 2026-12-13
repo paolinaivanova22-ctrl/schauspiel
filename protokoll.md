@@ -11,6 +11,18 @@
 
 - **Valentina Popović (Dozentin, 07.12.2026):** Wer in den englischsprachigen Raum will, soll das unbedingt angehen. Ein US-Artist-Visum sei machbar. → wird recherchiert (`material/usa-weg.md`).
 
+
+## Offene Ideen / Projekte (13.12.2026)
+- **Italienisches Showreel** (komplett auf Italienisch) mit Klassenkamerad **Marco**.
+  - Brainstorming nötig: Szene aus einer **original italienischsprachigen** Serie oder einem Film (Netflix o. Ä.) finden.
+  - Noch offen: jemand, der filmt.
+  - Reihenfolge: **erst nach der Luca-Szene**.
+- **Pole- und Tanz-Choreo** zusammenstellen, Outfit **nicht zu freizügig**.
+  - Wenn möglich noch diesen Winter, sonst später.
+  - Idee: ein Wochenende in die Schweiz zur Trainerin in der Pole Academy. Sie kennt Leute, die filmen können (kostet etwas).
+  - Alternative zur HMS-Studentin in Hamburg.
+- **Psychologie:** Bachelor eventuell lieber **vor Ort in Vollzeit**, dann den **Master flexibel bei UniDistance Suisse**. Infoveranstaltung von UniDistance besuchen.
+
 ## Wichtige Institutionen
 - **GVL** (Deutschland): kostenloser Wahrnehmungsvertrag, jederzeit möglich. Geld nur für gemeldete Produktionen mit medialer Nutzung (TV, Streaming).
 - **SWISSPERFORM** (Schweiz): Gegenstück zur GVL, kostenlos, für Filme/Serien auf SRG-Sendern. Meldung über Filmografie-Formular. **Beim ersten Schweizer TV-/Kinojob anmelden.**

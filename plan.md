@@ -56,7 +56,9 @@ _(LA-Reise läuft als Urlaub separat)_
 3. **Zweite Reel-Szene** auswählen (Englisch oder Schweizerdeutsch, Typ Outer Banks)
 
 ## Psychologie (siehe `material/psychologie-bachelor-remote.md`)
-- [ ] **Schlüsselfrage klären:** Assessment an der UZH **einmal** oder **zweimal** nicht bestanden? (UZH-Portal / info.bachelor@psychologie.uzh.ch). Bis 20.12.2026 schriftliche Bestätigung holen.
+- [x] **Schlüsselfrage geklärt (13.12.2026):** Assessment an der UZH nur **einmal** nicht bestanden → **keine Fachsperre**, Wechsel möglich.
+- [ ] Bei der Wunsch-Uni nachfragen, ob der Fehlversuch der UZH **angerechnet** wird (dann evtl. nur noch ein Versuch im Assessment).
+- [ ] Bachelor vor Ort: Uni Luzern (Psychologie seit 2024, ca. CHF 810/Semester) als Hauptkandidatin prüfen. Anmeldefrist Herbstsemester an Schweizer Unis üblicherweise **30. April**, auf der Website bestätigen.
 - [ ] Bei nur einmal nicht bestanden: UniDistance Suisse (CHF 1'300/Semester, komplett online). Anmeldefrist Herbst 2027: **31.05.2027**. Im Januar Student Services kontaktieren (0840 840 870, studentservices@unidistance.ch), Infowebinar im März/April besuchen.
 - [ ] Bei zweimal nicht bestanden: Beratung BIZ Luzern (041 228 52 52), vor jeder Zahlung schriftlich klären, ob ein Schweizer Master später möglich ist.
 

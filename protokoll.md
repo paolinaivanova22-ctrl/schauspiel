@@ -21,6 +21,11 @@
   - Wenn möglich noch diesen Winter, sonst später.
   - Idee: ein Wochenende in die Schweiz zur Trainerin in der Pole Academy. Sie kennt Leute, die filmen können (kostet etwas).
   - Alternative zur HMS-Studentin in Hamburg.
+- **Englische Szene mit Elisa** (15.12.2026): Szene aus der Serie „The Body“. Paolina spielt **Anja**, Elisa spielt **Elise**. Die beiden spüren Anziehung, Anja kann sich das wegen ihrer Religion nicht eingestehen.
+  - Option 1: Szene im Zimmer mit zwei Einzelbetten. Ort: filmisches Zimmer, z. B. über Airbnb für ein paar Stunden oder einen Tag mieten.
+  - Option 2: Szene im Locker Room. Ort: Kaifu Lodge anfragen, ob man in den Garderoben drehen darf.
+  - Idee: Ort nutzen, um **mehrere Szenen** zu drehen (auch für Elisa und evtl. andere), Kosten teilen.
+  - Planung: `material/szenen/elisa-szene-planung.md`
 - **Psychologie:** Bachelor eventuell lieber **vor Ort in Vollzeit**, dann den **Master flexibel bei UniDistance Suisse**. Infoveranstaltung von UniDistance besuchen.
 
 ## Wichtige Institutionen

@@ -12,6 +12,7 @@
 | Ausbildung | Schauspielschule Zerboni, Hamburg 2025–2027 (ohne Masterclass); Sal Romeo Coaching 2022–23; New York Film Academy 2022; Michelle Danner Acting Studio 2018 |
 | Coaching | Wöchentlicher Coach aus den USA (bereits vorher, wird fortgesetzt) |
 | Agentur | Fabelhaft (Sebastian Gerold, München) seit 4.9.2025, unbefristet, nicht exklusiv – siehe material/vertrag-analyse.md. Wechsel gewünscht |
+| Nebenjob | Kurstrainerin in der Kaifu Lodge Hamburg |
 | Parallel | Psychologie: 1 Jahr UZH (Assessment **einmal** nicht bestanden, keine Sperre; ECTS nur im Nebenfach Erziehungswissenschaft). Plan: Bachelor ab Herbst 2027 (vor Ort, evtl. Uni Luzern), Master flexibel (UniDistance) |
 | Skills | Spezialisierung Action/Martial Arts + Tanz. Sport: Kickboxen, Bühnenkampf, Kunstturnen, Bogenschießen, Pole Sport, Schwimmen. Tanz: Hip Hop, Pole, Bauchtanz, Modern. Gesang Pop (Mezzosopran), Klavier, Laufsteg, Führerschein B |
 | Profile | Filmmakers (16 Fotos, „Showreel 2026“, „About Me 2026“), Schauspielervideos |

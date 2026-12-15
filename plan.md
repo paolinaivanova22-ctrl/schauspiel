@@ -64,7 +64,9 @@ _(LA-Reise läuft als Urlaub separat)_
 
 ## LA-Reise (siehe `material/la-reise-kosten.md`)
 - [ ] Ferientermine der **Zerboni** bestätigen (Hamburger Schulferien: 01.–12.03.2027)
-- [ ] Mit Michaela abstimmen, Unterkunft klären
+- [x] Unterkunft: organisieren Freund + dessen bester Freund (kostenlos). Reisezeitraum **01.–14.03.2027**.
+- [ ] Mit Michaela abstimmen (Szenen, Kontakte, Manager-Empfehlung)
+- [ ] Branchen-Recherche: `material/la-maerz-2027-branche.md`. Wöchentlicher Check auf Open Calls/Workshops läuft automatisch (montags) bis zur Reise.
 - [ ] Flug bis Mitte Januar buchen, Preisalarm setzen (HAM über FRA/ZRH, ca. 550–900 €)
 - [ ] Erstberatung US-Einwanderungsanwältin vor dem Abflug
 

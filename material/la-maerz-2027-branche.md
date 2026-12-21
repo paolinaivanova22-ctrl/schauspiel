@@ -246,3 +246,9 @@ Grundidee: **ein fester Termin am Vormittag, einer am Nachmittag/Abend, der Rest
 ## Wöchentliche Updates
 _Automatischer Check jeden Montag bis zur Reise. Neue Einträge mit Datum und Quelle._
 
+
+### Check 21.12.2026
+- **Open Call „Joi Agency“** (Spielfilm-Drama, Haupt- und Nebenrollen, 20–70 J., Dreh März/April 2027 in LA und San Francisco). Gesucht sind **LA-basierte** Darsteller:innen, und der Dreh ist bezahlte Arbeit. Mit ESTA ist das **nicht erlaubt**. Nur als Signal, dass für März 2027 schon gecastet wird. Quelle: [Backstage](https://www.backstage.com/magazine/article/now-casting-contemporary-drama-film-80781/) (Snippet, nicht geprüft).
+- **LA Shorts Fest 04.–10.03.2027**: Termin bestätigt, Spielort 2027 weiterhin offen (bisher Regal LA Live, 1000 W Olympic Blvd). Programm erscheint voraussichtlich ab Februar. Quelle: [Festhome](https://filmmakers.festhome.com/festival/la-shorts-international-film-festival)
+- **SEEfest 2027**: weiterhin kein Termin (Muster: letzte April-/erste Maiwoche). Quelle: [SEEfest](https://seefilmla.org/about-seefest/)
+- **Ohne Treffer für März 2027:** CD-Workshops (die SAG-Foundation-Klassen von März 2026 sind nur für Mitglieder), Millennium-Specials, Stunt-Workshops. Die Kalender werden meist erst 4–8 Wochen vorher veröffentlicht, deshalb ab Mitte Januar genauer hinschauen.

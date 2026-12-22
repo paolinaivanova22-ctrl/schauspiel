@@ -65,7 +65,7 @@ _(LA-Reise läuft als Urlaub separat)_
 ## Fristen-Übersicht Bachelor Psychologie (Details: `material/psychologie-fristen-uebersicht.md`)
 - [ ] Jan 2027: UZH-Status schriftlich bestätigen lassen; Luzern + UniDistance mit Fragen anschreiben
 - [ ] 15.02.2027: Anmeldefenster Uni Luzern öffnet (online, Uniportal)
-- [ ] März 2027: Infoveranstaltung UniDistance (Datum eintragen, anmelden)
+- [x] 24.03.2027, 17:30: Infoveranstaltung UniDistance (angemeldet, bestätigt). Fragen zum Master vorbereiten
 - [ ] 30.04.2027: **Anmeldeschluss Uni Luzern** (bestätigen)
 - [ ] 31.05.2027: **Anmeldeschluss UniDistance** (Poststempel, beglaubigte Kopien)
 - [ ] Jan 2027: UniDistance schriftlich fragen, ob ein Luzerner Bachelor zum Online-Master zulässt (klinische ECTS, Praktikum)

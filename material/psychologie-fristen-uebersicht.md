@@ -1,6 +1,6 @@
 # Psychologie-Bachelor ab Herbst 2027 – Fristen-Übersicht (Stand: 22.12.2026)
 
-**Entscheidungsstand:** Hauptplan = **Uni Luzern** (BSc Psychologie, vor Ort). Alternative = **UniDistance Suisse** („Fernuni Schweiz“, fernuni.ch / unidistance.ch, komplett online). Infoveranstaltung der Fernuni: **März 2027**.
+**Entscheidungsstand:** Hauptplan = **Uni Luzern** (BSc Psychologie, vor Ort). Alternative = **UniDistance Suisse** („Fernuni Schweiz“, fernuni.ch / unidistance.ch, komplett online). Infoveranstaltung der Fernuni: **24.3.2027, 17:30 (angemeldet, bestätigt)**.
 Hintergrund und Quellen: `material/psychologie-bachelor-remote.md`, `material/psychologie-studium.md`.
 
 > **Ehrlichkeitshinweis:** Fristen für 2027 sind aus den Regeln der Vorjahre abgeleitet. Die Daten für Herbst 2027 müssen auf den Websites bestätigt werden (Spalte „Status“).
@@ -14,7 +14,7 @@ Hintergrund und Quellen: `material/psychologie-bachelor-remote.md`, `material/ps
 | **Jan 2027** | UniDistance Student Services (0840 840 870, studentservices@unidistance.ch): Zulassung, Anrechnung, Prüfungen aus dem Ausland | Paolina | offen |
 | **ab Jan 2027** | Anmeldeportal und Fristen auf unilu.ch/studium/anmeldung-und-zulassung gegenprüfen | Claude | offen |
 | **ab 15.02.2027** | **Uni Luzern: Anmeldefenster öffnet** (Uniportal, online) | Paolina | abgeleitet aus FAQ, bestätigen |
-| **März 2027** | **UniDistance-Infoveranstaltung** (online). In der Recherche genannt: 17.3., 24.3., 31.3., 29.4.2027, widersprüchlich. Genaues Datum von Paolina einsetzen, dann anmelden | Paolina | Datum offen |
+| **24.03.2027, 17:30** | **UniDistance-Infoveranstaltung** (online). **Angemeldet und bestätigt.** Fragen aus dem Abschnitt „Master“ mitnehmen | Paolina | bestätigt |
 | **Anfang April 2027** | **Entscheidung** Luzern vs. UniDistance, damit vor den Fristen Zeit bleibt | Paolina | – |
 | **ca. 15.04.2027** | Interne Frist: alle Unterlagen für Luzern bereit (Ausweis, Maturazeugnis, UZH-Bestätigung/Transcript, Wohnsitz) | Paolina | – |
 | **30.04.2027** | **Uni Luzern: Anmeldeschluss Herbstsemester 2027** (Start nur im Herbst) | Paolina | abgeleitet, bestätigen |
@@ -33,7 +33,7 @@ Hintergrund und Quellen: `material/psychologie-bachelor-remote.md`, `material/ps
 | Spätere Master-Option | Master Luzern ab Herbst 2027 geplant | Master Psychologie online |
 | Risiko UZH-Fehlversuch | klären (Anrechnung?) | klären (Anrechnung?) |
 
-**Empfehlung:** Beide Anmeldungen vorbereiten. Luzern **zuerst** (Frist 30.4.), UniDistance als Auffangnetz (Frist 31.5.). Die Frist der Fernuni liegt nach der Luzerner Frist, so lässt sich erst nach der Infoveranstaltung im März entscheiden, ob man sie wirklich braucht.
+**Empfehlung:** Beide Anmeldungen vorbereiten. Luzern **zuerst** (Frist 30.4.), UniDistance als Auffangnetz (Frist 31.5.). Die Frist der Fernuni liegt nach der Luzerner Frist, so lässt sich erst nach der Infoveranstaltung am 24.3. entscheiden, ob man sie wirklich braucht.
 
 ## Zu klären nach der Infoveranstaltung
 - Passt das Studienmodell zu Drehzeiten? Wie flexibel sind Prüfungen (Termine, Ort)?

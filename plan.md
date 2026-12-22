@@ -66,6 +66,8 @@ _(LA-Reise läuft als Urlaub separat)_
 - [ ] Ferientermine der **Zerboni** bestätigen (Hamburger Schulferien: 01.–12.03.2027)
 - [x] Unterkunft: organisieren Freund + dessen bester Freund (kostenlos). Reisezeitraum **01.–14.03.2027**.
 - [ ] Mit Michaela abstimmen (Szenen, Kontakte, Manager-Empfehlung)
+- [ ] e-TALENTA-Profil für US-Casting Directors optimieren (Sprachen, US-Akzent, Skills, Arbeitserlaubnis), siehe `material/la-meetings-vorab.md`
+- [ ] Danner Studio und NYFA-Alumni nach Manager-Kontakten fragen; Meeting-Anfragen ab Ende Jan. (nur mit Freigabe)
 - [ ] Branchen-Recherche: `material/la-maerz-2027-branche.md`. Wöchentlicher Check auf Open Calls/Workshops läuft automatisch (montags) bis zur Reise.
 - [ ] Flug bis Mitte Januar buchen, Preisalarm setzen (HAM über FRA/ZRH, ca. 550–900 €)
 - [ ] Erstberatung US-Einwanderungsanwältin vor dem Abflug

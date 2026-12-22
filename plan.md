@@ -68,6 +68,7 @@ _(LA-Reise läuft als Urlaub separat)_
 - [ ] März 2027: Infoveranstaltung UniDistance (Datum eintragen, anmelden)
 - [ ] 30.04.2027: **Anmeldeschluss Uni Luzern** (bestätigen)
 - [ ] 31.05.2027: **Anmeldeschluss UniDistance** (Poststempel, beglaubigte Kopien)
+- [ ] Jan 2027: UniDistance schriftlich fragen, ob ein Luzerner Bachelor zum Online-Master zulässt (klinische ECTS, Praktikum)
 
 ## LA-Reise (siehe `material/la-reise-kosten.md`)
 - [ ] Ferientermine der **Zerboni** bestätigen (Hamburger Schulferien: 01.–12.03.2027)

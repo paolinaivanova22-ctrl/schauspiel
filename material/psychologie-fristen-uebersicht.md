@@ -39,3 +39,33 @@ Hintergrund und Quellen: `material/psychologie-bachelor-remote.md`, `material/ps
 - Passt das Studienmodell zu Drehzeiten? Wie flexibel sind Prüfungen (Termine, Ort)?
 - Anrechnung von ECTS Erziehungswissenschaft (UZH)?
 - Master-Zugang für späteren Weg (Psychotherapie/PsyKo-Anerkennung).
+
+## Master: flexibel online bei UniDistance (Plan ab 22.12.2026)
+
+**Idee:** Bachelor vor Ort (Luzern), danach **Master online bei UniDistance Suisse**, damit Drehs und Reisen planbar bleiben.
+
+| Punkt | Stand (aus `material/psychologie-studium.md`) |
+|---|---|
+| Zulassung | Bachelor in Psychologie von UniDistance, einer anderen Schweizer Uni oder aus dem Ausland. Ein Luzerner Bachelor genügt also grundsätzlich |
+| Umfang | 120 ECTS, 6 Semester Teilzeit, Praktikum + Masterarbeit Pflicht (Praktikum braucht Präsenz vor Ort) |
+| Kosten | ca. CHF 1'900/Semester |
+| Sprache | Deutsch/Französisch (Quellen widersprüchlich, prüfen) |
+| Titel/Weiterbildung | Schweizer Master → „Psychologin“; laut UniDistance erfüllt er die klinischen Inhalte für die Psychotherapie-Weiterbildung (bestätigen lassen) |
+| Fixpunkte | Online-Prüfungen im Januar und Juni, Zeitzone bei Drehs in den USA beachten |
+| Frist | UniDistance: **31.5. (Herbst) / 30.11. (Frühjahr)**. Bei Master-Start erneut gegenprüfen |
+
+**Zeitliche Planung (grob):** Bachelor Herbst 2027 bis ca. Sommer 2030 (6 Semester Vollzeit) → **Master-Anmeldung voraussichtlich bis 31.5.2030** für Herbst 2030, falls der Bachelor rechtzeitig fertig ist.
+
+**Was beim Bachelor-Wahl jetzt schon zählt (damit der Master später klappt):**
+- Im Luzerner Bachelor **klinische Psychologie und Psychopathologie** belegen und sauber dokumentieren (Transcript).
+- Statistik-Kenntnisse nachweisbar halten.
+- Beim UniDistance-Master: **mindestens 2/3 der Master-ECTS** müssen dort erworben werden, also kaum Anrechnung von außen.
+- Alternative: Luzern bietet **ab Herbst 2027 einen eigenen Master** (Präsenz). Als Rückfalloption im Hinterkopf behalten.
+
+**Offene Fragen (schriftlich an UniDistance, Januar 2027):**
+1. Gibt es im deutschsprachigen Master eine klinische Vertiefung, und wie viele klinische ECTS sind möglich?
+2. Wird ein Luzerner Bachelor ohne Auflagen akzeptiert?
+3. Wie funktioniert das Praktikum, wenn man für Drehs viel unterwegs ist?
+4. Prüfungen aus dem Ausland (USA) möglich?
+
+**Alternative, falls UniDistance doch auch den Bachelor übernehmen soll:** Dann entfällt der Wechsel, und Bachelor und Master laufen am selben Ort online. Das entscheidet sich nach der Infoveranstaltung im März.

@@ -41,5 +41,5 @@
 | 20.11.2026 | Keine teure Demobandfirma; eigenes Material mit Filmstudierenden und Freunden |
 | 20.11.2026 | Agenturbewerbungen erst mit neuem Reel (Frühjahr 2027); Schweizer Werbe-Karteien schon jetzt möglich |
 | 07.12.2026 | Ziel bestätigt: englischsprachiger Markt (USA/international) **und** Psychologie zu Ende studieren (sicherer Hafen + Leidenschaft; Fernziel Forschung/Therapie, evtl. für Schauspieler:innen). Nach der Zerboni zuerst eine seriöse Agentur in Europa für erste Drehtage/Credits. |
-| 22.12.2026 | Bachelor Psychologie ab Herbst 2027: **Uni Luzern** wahrscheinlich; Alternative **UniDistance (Fernuni Schweiz)**, Infoveranstaltung März 2027. Fristen siehe `material/psychologie-fristen-uebersicht.md` |
+| 22.12.2026 | Bachelor Psychologie ab Herbst 2027: **Uni Luzern** wahrscheinlich; Alternative **UniDistance (Fernuni Schweiz)**, Infoveranstaltung März 2027. Fristen siehe `material/psychologie-fristen-uebersicht.md`. **Idee:** Master danach flexibel online bei UniDistance (Details im Abschnitt „Master“ der Fristen-Übersicht) |
 | 26.11.2026 | **Priorität 1:** Action-/Kampfszene mit Luca (Choreo + Gegner). **Priorität 2:** Tanz-Skillvideo im Pole-Studio. Danach zweite Reel-Szene (Englisch oder Schweizerdeutsch, Typ Outer Banks) |

@@ -62,6 +62,13 @@ _(LA-Reise läuft als Urlaub separat)_
 - [ ] Bei nur einmal nicht bestanden: UniDistance Suisse (CHF 1'300/Semester, komplett online). Anmeldefrist Herbst 2027: **31.05.2027**. Im Januar Student Services kontaktieren (0840 840 870, studentservices@unidistance.ch), Infowebinar im März/April besuchen.
 - [ ] Bei zweimal nicht bestanden: Beratung BIZ Luzern (041 228 52 52), vor jeder Zahlung schriftlich klären, ob ein Schweizer Master später möglich ist.
 
+## Fristen-Übersicht Bachelor Psychologie (Details: `material/psychologie-fristen-uebersicht.md`)
+- [ ] Jan 2027: UZH-Status schriftlich bestätigen lassen; Luzern + UniDistance mit Fragen anschreiben
+- [ ] 15.02.2027: Anmeldefenster Uni Luzern öffnet (online, Uniportal)
+- [ ] März 2027: Infoveranstaltung UniDistance (Datum eintragen, anmelden)
+- [ ] 30.04.2027: **Anmeldeschluss Uni Luzern** (bestätigen)
+- [ ] 31.05.2027: **Anmeldeschluss UniDistance** (Poststempel, beglaubigte Kopien)
+
 ## LA-Reise (siehe `material/la-reise-kosten.md`)
 - [ ] Ferientermine der **Zerboni** bestätigen (Hamburger Schulferien: 01.–12.03.2027)
 - [x] Unterkunft: organisieren Freund + dessen bester Freund (kostenlos). Reisezeitraum **01.–14.03.2027**.

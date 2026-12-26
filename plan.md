@@ -60,6 +60,7 @@ _(LA-Reise läuft als Urlaub separat)_
 - [ ] Bei der Wunsch-Uni nachfragen, ob der Fehlversuch der UZH **angerechnet** wird (dann evtl. nur noch ein Versuch im Assessment).
 - [ ] Bachelor vor Ort: Uni Luzern (Psychologie seit 2024, ca. CHF 810/Semester) als Hauptkandidatin prüfen. Anmeldefrist Herbstsemester an Schweizer Unis üblicherweise **30. April**, auf der Website bestätigen.
 - [ ] Bei nur einmal nicht bestanden: UniDistance Suisse (CHF 1'300/Semester, komplett online). Anmeldefrist Herbst 2027: **31.05.2027**. Im Januar Student Services kontaktieren (0840 840 870, studentservices@unidistance.ch), Infowebinar im März/April besuchen.
+- [ ] Luzern-Nebenjobs und Vita (KKL, Simulationspersonen, HSLU-Filme): siehe `material/luzern-kkl-jobs.md`. Offen: Ausnahme für bezahlte Musical-Bühne ja/nein?
 - [ ] Bei zweimal nicht bestanden: Beratung BIZ Luzern (041 228 52 52), vor jeder Zahlung schriftlich klären, ob ein Schweizer Master später möglich ist.
 
 ## LA-Reise (siehe `material/la-reise-kosten.md`)

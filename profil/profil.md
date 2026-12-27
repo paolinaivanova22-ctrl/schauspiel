@@ -34,7 +34,7 @@
 - Fehlt laut Agent: „Schmuseszene“ (romantisch), Skills-Videos
 
 ## Zielrichtung
-- **Medien:** Film, Serie, Werbung. **Kein Theater.**
+- **Medien:** Schwerpunkt Film, Serie, Werbung. **Theater/Musical in Luzern und Umgebung möglich**, wenn es mit dem Studium vereinbar ist und bezahlt wird oder in der Vita stark ist (seit 27.12.2026).
 - **Märkte:** Englischsprachig (Priorität), DACH, Italien/Spanien; Schweiz für Werbung
 - **Wunschrollen:** Outer-Banks-Universum (z. B. Sofia, Rafes Freundin), Action (Lara-Croft-Typ)
 - **Werte:** nur Projekte, die sie moralisch vertreten kann; lieber inspirierende Geschichten. Schauspiel soll nicht die einzige Einnahmequelle sein.

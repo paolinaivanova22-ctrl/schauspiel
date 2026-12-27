@@ -37,8 +37,10 @@
 | Datum | Entscheidung |
 |---|---|
 | 18.11.2026 | Kein 3. Jahr (Masterclass) an der Zerboni; Psychologiestudium in der Schweiz ab Sommer 2027 parallel |
-| 18.11.2026 | Kein Theater; nur Film, Serie, Werbung |
+| 18.11.2026 | ~~Kein Theater; nur Film, Serie, Werbung~~ → am 27.12.2026 geändert (siehe unten) |
 | 20.11.2026 | Keine teure Demobandfirma; eigenes Material mit Filmstudierenden und Freunden |
 | 20.11.2026 | Agenturbewerbungen erst mit neuem Reel (Frühjahr 2027); Schweizer Werbe-Karteien schon jetzt möglich |
 | 07.12.2026 | Ziel bestätigt: englischsprachiger Markt (USA/international) **und** Psychologie zu Ende studieren (sicherer Hafen + Leidenschaft; Fernziel Forschung/Therapie, evtl. für Schauspieler:innen). Nach der Zerboni zuerst eine seriöse Agentur in Europa für erste Drehtage/Credits. |
 | 26.11.2026 | **Priorität 1:** Action-/Kampfszene mit Luca (Choreo + Gegner). **Priorität 2:** Tanz-Skillvideo im Pole-Studio. Danach zweite Reel-Szene (Englisch oder Schweizerdeutsch, Typ Outer Banks) |
+| 27.12.2026 | **Theater und Musical sind wieder möglich**, wenn (a) der Ort in Luzern oder der Umgebung liegt, (b) es mit dem Studium vereinbar ist und (c) es **bezahlt** ist **oder** in der Vita richtig gut aussieht (dann auch unbezahlt). Film, Serie und Werbung bleiben der Schwerpunkt. |
+| 27.12.2026 | **Credits für die Vita haben Priorität:** Kurzfilme an der **HSLU** (und ZHdK) und andere Projekte in der Region regelmäßig und gründlich prüfen, um mögliche Bewerbungen zu finden. Läuft als wöchentlicher Check, siehe `material/luzern-kkl-jobs.md`. |

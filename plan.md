@@ -70,6 +70,10 @@ _(LA-Reise läuft als Urlaub separat)_
 - [ ] 31.05.2027: **Anmeldeschluss UniDistance** (Poststempel, beglaubigte Kopien)
 - [ ] Jan 2027: UniDistance schriftlich fragen, ob ein Luzerner Bachelor zum Online-Master zulässt (klinische ECTS, Praktikum)
 
+## Nebenjob Raum Luzern ab Sept 2027 (siehe `material/jobs-luzern-ab-sept-2027.md`)
+- [ ] Ab Mai 2027: Initiativbewerbungen an Schulen im künftigen Wohnort
+- [ ] Ab Sept 2027: Stellen (Stellvertretungen, Betreuung, Kinderkurse) beobachten, Fund im Verlauf eintragen
+
 ## LA-Reise (siehe `material/la-reise-kosten.md`)
 - [ ] Ferientermine der **Zerboni** bestätigen (Hamburger Schulferien: 01.–12.03.2027)
 - [x] Unterkunft: organisieren Freund + dessen bester Freund (kostenlos). Reisezeitraum **01.–14.03.2027**.

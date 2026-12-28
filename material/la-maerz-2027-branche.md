@@ -252,3 +252,6 @@ _Automatischer Check jeden Montag bis zur Reise. Neue Einträge mit Datum und Qu
 - **LA Shorts Fest 04.–10.03.2027**: Termin bestätigt, Spielort 2027 weiterhin offen (bisher Regal LA Live, 1000 W Olympic Blvd). Programm erscheint voraussichtlich ab Februar. Quelle: [Festhome](https://filmmakers.festhome.com/festival/la-shorts-international-film-festival)
 - **SEEfest 2027**: weiterhin kein Termin (Muster: letzte April-/erste Maiwoche). Quelle: [SEEfest](https://seefilmla.org/about-seefest/)
 - **Ohne Treffer für März 2027:** CD-Workshops (die SAG-Foundation-Klassen von März 2026 sind nur für Mitglieder), Millennium-Specials, Stunt-Workshops. Die Kalender werden meist erst 4–8 Wochen vorher veröffentlicht, deshalb ab Mitte Januar genauer hinschauen.
+
+### Check 28.12.2026
+- Keine neuen Einträge. Für CD-Workshops, Intensives, Millennium/TMilly-Specials und Stunt-Kurse im März 2027 sind noch keine Termine veröffentlicht. LA Shorts Fest: Programm und Spielort weiterhin offen.

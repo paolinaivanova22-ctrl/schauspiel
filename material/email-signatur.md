@@ -3,13 +3,16 @@
 Einrichten: Gmail → Einstellungen → Alle Einstellungen → Allgemein → Signatur → Neu.
 Für Bewerbungen und Updates standardmäßig verwenden.
 
-## Kurzversion (für den Alltag)
+## Kurzversion (für den Alltag) – Design B, gewählt 30.12.2026
 ```
+—
 Paolina Ivanova
 Schauspielerin | Actress
-▶ Filmmakers: https://www.filmmakers.eu/de/actors/paolina-ivanova
-▶ Instagram: @paolina.ivanova
-+41 76 342 97 55
+
+Profil & Showreel  →  filmmakers.eu/de/actors/paolina-ivanova
+Instagram          →  @paolina.ivanova
+Telefon            →  +41 76 342 97 55
+Agentur            →  Agentur Fabelhaft · Sebastian Gerold · buero@agenturfabelhaft.de
 ```
 
 ## Version Deutsch

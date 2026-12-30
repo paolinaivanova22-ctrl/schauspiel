@@ -25,7 +25,7 @@
 - Theater (Schule): Absolute Giganten (2026, Telsa), Die Welle (2026) – MUT Theater
 
 ## Vorhandenes Material (gesichtet 19.11.2026)
-- **Fotos:** 16 Bilder, v. a. Elena Zaucke. Hochwertig und stimmig, aber fast alle gleiche Stimmung
+- **Fotos:** 16 Bilder, v. a. Elena Zaucke, außerdem Sophie Spahn (Dutt- und Locken-Looks). Hochwertig und stimmig, aber fast alle gleiche Stimmung
   (urban, kühl, ernst; Lederjacke/Slipdress). Nur 1 lachendes Bild. Fehlt: helles Werbe-/Commercial-Foto, Action/Sport-Look.
 - **„Showreel 2026“ (58 s):** eigentlich nur **eine** Szene (Arzt-Szene im Kittel mit Partner),
   ca. die Hälfte der Zeit ist der Partner im Bild. Kein Englisch, keine Action, keine Bandbreite.

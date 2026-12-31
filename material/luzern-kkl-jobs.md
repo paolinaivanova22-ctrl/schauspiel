@@ -84,3 +84,7 @@ _Automatischer Check jeden Donnerstag: HSLU/ZHdK-Kurzfilme, Castings in der Zent
 ### Check 27.12.2026 (Erstrecherche)
 - Keine offene Ausschreibung gefunden, die passt: HSLU-Kurzfilme, Luzerner Theater, Freilichtspiele 2027 und Musicals in der Region.
 - Gefunden, aber unpassend: ein TV-Casting München/Luzern (nur Männer, 2026 vorbei) und die Jugendfilmtage 2027 (Jugendprojekt).
+
+### Check 31.12.2026
+- Keine offene, passende Ausschreibung (HSLU, ZHdK, Kurzfilme Zentralschweiz/Zürich, Freilicht, Musical).
+- Für die Watch-List: Die **Tellspiele Altdorf** casten Sprechrollen jeweils im Okt./Nov. vor der Saison ([Anmeldeblatt 2026](https://www.tellspiele.ch/images/content/Tell%202026/AnmeldeblattCasting.pdf)). Das **Schauspielhaus Zürich** führt eine Statisterie-Seite ([Extras-Casting](https://www.schauspielhaus.ch/en/36523/extras-casting)), die eher Geld und Netzwerk bringt als einen Vita-Eintrag.
